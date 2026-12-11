@@ -4,6 +4,12 @@ The expiration date plugin adds the option to make a PDC item expire after certa
 
 Expired items can be retrieved from the endpoint `owc/pwc/v1/items/expired`.
 
+### Requirements ###
+
+The following plugins must be installed and active:
+
+* [OpenPDC Base](https://github.com/OpenWebconcept/plugin-pdc-base)
+
 ### How do I get set up? ###
      
 * Unzip and/or move all files to the /wp-content/plugins/pdc-expiration-date directory

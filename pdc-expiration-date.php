@@ -5,6 +5,7 @@
  * Plugin URI:        https://www.yardinternet.nl/
  * Description:       Make a PDC item expire after a certain date
  * Version:           1.0.7
+ * Requires Plugins:  pdc-base
  * Author:            Yard Internet
  * Author URI:        https://www.yardinternet.nl/
  * License:           GPL-3.0
